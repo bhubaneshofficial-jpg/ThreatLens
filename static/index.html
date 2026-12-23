@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ThreatLens</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>ThreatLens</h1>
+  <p>Check a URL, domain or IP address against public threat feeds.</p>
+  <form id="form">
+    <input id="q" aria-label="URL, domain or IP" placeholder="malware.example/payload.exe" minlength="3" required>
+    <button>Check</button>
+  </form>
+  <p id="result" role="status"></p>
+  <h2>Indicators by category</h2>
+  <ul id="cats"></ul>
+  <h2>Recently seen (do not visit)</h2>
+  <ul id="recent"></ul>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
